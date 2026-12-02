@@ -34,23 +34,27 @@ Fusion’s native dialogs are functional, but they are often modal (blocking you
 
 ### Manual Installation Options
 
-This script requires a quick manual installation. You can choose to install it in Fusion's default scripts directory or a custom folder of your choice.
+This add-in requires a quick manual installation. You can choose to install it in Fusion's default directory or a custom folder of your choice.
 
 #### Option 1: Install in the Default Fusion Directory
-1. **Download:** Download the source code as a ZIP file and extract the `LiveUtilities` folder.
-2. **Move the Folder:** Move the entire `LiveUtilities` folder into your native Fusion Scripts directory:
-   * **Windows:** `%appdata%\Autodesk\Autodesk Fusion 360\API\Addins`
-   * **Mac:** `~/Library/Application Support/Autodesk/Autodesk Fusion 360/API/Addins`
+1. **Download:** Download the latest release ZIP (`LiveUtilities-vX.Y.Z.zip`) from the [Latest Release](https://github.com/edjohnson100/LiveUtilities/releases/latest) and extract the `LiveUtilities` folder (it is already named correctly for Fusion).
+   *(Alternatively, download the [LiveUtilities Main Branch](https://github.com/edjohnson100/LiveUtilities/archive/refs/heads/main.zip) or use the green `Code` button → **Download ZIP**, then extract and rename `LiveUtilities-main` to `LiveUtilities` — Fusion requires the folder name to match the add-in name exactly.)*
+2. **Move the Folder:** Move the entire `LiveUtilities` folder into your native Fusion Add-Ins directory:
+   * **Windows:** `%appdata%\Autodesk\Autodesk Fusion 360\API\AddIns`
+     * *Note: This path is hidden by default in Windows. Copy and paste the entire path above into the File Explorer address bar to navigate there directly, bypassing the need to toggle hidden files/folders on.*
+   * **Mac:** `~/Library/Application Support/Autodesk/Autodesk Fusion 360/API/AddIns`
+     * *Note: `~/Library` is hidden by default on macOS as well. In Finder, press `Cmd+Shift+G` (Go to Folder), paste the path above, and press Enter to navigate there directly.*
 3. **Open Fusion:** Press `Shift + S` to open the **Scripts and Add-Ins** dialog.
-4. **Run the Script:** Make sure the **Add-ins** filter checkbox is checked. You should see **LiveUtilities** in the list of add-ins. You may want to check the 'Run on startup' option so it automatically runs when Fusion starts. Click the **Run** icon to execute the add-in.
+4. **Run the Add-in:** Make sure the **Add-Ins** filter checkbox is checked. You should see **LiveUtilities** in the list of add-ins. You may want to check the **Run on startup** option so it automatically runs when Fusion starts. Click the **Run** icon to execute the add-in.
 
 #### Option 2: Install in a Custom Directory
-1. **Download:** Download the source code as a ZIP file and extract the `LiveUtilities` folder.
+1. **Download:** Download the latest release ZIP (`LiveUtilities-vX.Y.Z.zip`) from the [Latest Release](https://github.com/edjohnson100/LiveUtilities/releases/latest) and extract the `LiveUtilities` folder (it is already named correctly for Fusion).
+   *(Alternatively, download the [LiveUtilities Main Branch](https://github.com/edjohnson100/LiveUtilities/archive/refs/heads/main.zip) or use the green `Code` button → **Download ZIP**, then extract and rename `LiveUtilities-main` to `LiveUtilities` — Fusion requires the folder name to match the add-in name exactly.)*
 2. **Organize:** Create a dedicated folder on your computer for your Fusion tools (e.g., `Documents\Fusion_Tools`) and move the `LiveUtilities` folder inside it.
 3. **Open Fusion:** Press `Shift + S` to open the **Scripts and Add-Ins** dialog.
 4. **Add the Add-in:** Click the grey **"+"** icon next to the search box at the top of the dialog and select **Script or add-in from device**.
 5. **Locate:** Navigate to your custom folder, select the `LiveUtilities` folder, and click **Select Folder**.
-6. **Run the Add-in:** Make sure the **Add-ins** filter checkbox is checked. You should now see **LiveUtilities** listed. You may want to check the 'Run on startup' option so it automatically runs when Fusion starts. Click the **Run** icon to execute the add-in.
+6. **Run the Add-in:** Make sure the **Add-Ins** filter checkbox is checked. You should see **LiveUtilities** in the list of add-ins. You may want to check the **Run on startup** option so it automatically runs when Fusion starts. Click the **Run** icon to execute the add-in.
 
 ## Using LiveUtilities
 

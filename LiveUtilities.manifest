@@ -1,7 +1,7 @@
 {
 	"autodeskProduct": "Fusion",
 	"type": "addin",
-	"id": "b7a3d1e4-9f2c-48a1-b5e6-7c8d9a0f1b2c",
+	"id": "3bb003e9-ae0f-4115-9e2d-9c6ab960bc98",
 	"author": "Ed Johnson - Making With An EdJ",
 	"description":	{
 		"":	"A unified, persistent palette for real-time management of User Parameters, Configuration Snapshots, Design Changelogs, Macro Scripts, and UI Themes."
