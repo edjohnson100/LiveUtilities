@@ -1,6 +1,6 @@
 # LiveUtilities for Autodesk Fusion
 
-**Version:** 1.6.3
+**Version:** 1.6.4
 
 **Author:** Ed Johnson (Making With An EdJ)
 
@@ -19,16 +19,12 @@ Fusion’s native dialogs are functional, but they are often modal (blocking you
 **LiveUtilities** solves this by combining LiveParameters, LiveConfig, a Changelog Sidecar, and a Macro Launcher into a single, modeless HTML palette that docks right inside Fusion. Instead of constantly opening and closing native dialogs, you have a persistent, tabbed interface to manage your design's math, states, and utilities in real-time.
 
 ---
-## ✨ What's New in v1.6.3
+## ✨ What's New in v1.6.4
 
-* **Fixed a crash when editing items with special characters in their name or comment:** A parameter comment, `CFG_` feature/visibility name, or linked script name containing a straight apostrophe, a line break in a multi-line comment, or a literal double quote could silently fail to open its Edit/Rename/Unlink dialog — clicking the button did nothing, with a `SyntaxError` visible only in DevTools. All free-text fields embedded in the palette's click handlers now go through a single, consistent encode/decode pattern that handles any character safely.
+* **New unique manifest GUID:** Assigned a fresh unique add-in ID in `LiveUtilities.manifest` so it can never collide with older prototypes.
+* **Updated installation documentation:** Standardized README installation instructions with Latest Release ZIP downloads and Windows/macOS hidden-folder navigation notes.
 
-## ✨ What's New in v1.6.2
-
-* **Refreshed app icon and tool clip:** Replaced the placeholder toolClip image and updated the add-in's app icon.
-* **Clearer command tooltip:** The Scripts and Add-ins button description now spells out what LiveUtilities actually manages (User Parameters, Configuration Snapshots, Design Changelogs, Macro Scripts, and UI Themes) instead of a shorter generic blurb.
-
-*For older release notes, please see the **CHANGELOG**.*
+*For older release notes, please see the **[CHANGELOG](CHANGELOG.md)**.*
 
 ## Installation
 

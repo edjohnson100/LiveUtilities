@@ -1,6 +1,12 @@
 # LiveUtilities Changelog
 
 ---
+## ✨ What's New in v1.6.4
+
+* **New unique manifest GUID:** Assigned a fresh unique add-in ID in `LiveUtilities.manifest` so it can never collide with older prototypes.
+* **Updated installation documentation:** Standardized README installation instructions with Latest Release ZIP downloads and Windows/macOS hidden-folder navigation notes.
+
+---
 ## ✨ What's New in v1.6.3
 
 * **Fixed a crash when editing items with special characters in their name or comment:** A parameter comment, `CFG_` feature/visibility name, or linked script name containing a straight apostrophe, a line break in a multi-line comment, or a literal double quote could silently fail to open its Edit/Rename/Unlink dialog — clicking the button did nothing, with a `SyntaxError` visible only in DevTools. All free-text fields embedded in the palette's click handlers now go through a single, consistent encode/decode pattern that handles any character safely.
